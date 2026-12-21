@@ -8,6 +8,15 @@ The excuse is the whole entry: half-asleep, believable, specific.
 
 import os
 
+# Why this excuse: everyone has lived the false-awakening morning.
+# The alarm really did ring, the routine really did feel completed,
+# and the coffee really did taste earned -- none of it happened.
+# The punchline lands because dream-me, the only witness, is also
+# the one who finally notices the clock. It is short enough to
+# mutter half asleep, specific enough to picture, and honest in
+# the one way that matters: the sleeper genuinely believed he
+# was already up. No neighbor, no broken phone, no act of God --
+# just a brain that clocked in early and forgot to tell the body.
 EXCUSE = (
     "Sorry, I heard it, got up, made coffee in my dream, drank it, "
     "and only woke up when dream-me asked why I was still late."

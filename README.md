@@ -11,6 +11,16 @@ One short line, muttered half asleep: the alarm was heard, the
 morning routine even happened — it just happened in a dream, coffee
 included, and dream-me was the one who noticed the problem.
 
+The false awakening is the most believable lie a sleeper can tell,
+because it is barely a lie at all. He heard the alarm. He got up.
+He made coffee and drank it. Every step felt real, which is exactly
+why the real alarm never stood a chance: as far as his brain was
+concerned, the morning was already handled. The only honest actor
+in the story is dream-me, who eventually looks at the clock, looks
+back at the bed, and asks the question nobody wants to hear from
+themselves. That small betrayal -- being ratted out by your own
+dream -- is the joke, and it fits in one breath.
+
 ## Run
 
 ```sh
